@@ -1,0 +1,10 @@
+/audio/*
+  Cache-Control: public, max-age=604800
+/img/*
+  Cache-Control: public, max-age=604800
+/three.min.js
+  Cache-Control: public, max-age=604800
+/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+/*
+  X-Content-Type-Options: nosniff

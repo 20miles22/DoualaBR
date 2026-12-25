@@ -1,0 +1,37 @@
+[
+ {
+  "title": "Tail Lights Glowing",
+  "file": "music/tail-lights-glowing.mp3",
+  "genre": "Neo-Soul",
+  "seconds": 161,
+  "authorized": true
+ },
+ {
+  "title": "Douala Royale",
+  "file": "music/douala-royale.mp3",
+  "genre": "Afrobeats Trap Fusion",
+  "seconds": 66,
+  "authorized": true
+ },
+ {
+  "title": "Still on the Floor",
+  "file": "music/still-on-the-floor.mp3",
+  "genre": "Bedroom Pop",
+  "seconds": 159,
+  "authorized": true
+ },
+ {
+  "title": "C'est Douala ou rien",
+  "file": "music/c-est-douala-ou-rien.mp3",
+  "genre": "Mboa Rap / Afro-Trap",
+  "seconds": 168,
+  "authorized": true
+ },
+ {
+  "title": "Douala Ascendant",
+  "file": "music/douala-ascendant.mp3",
+  "genre": "Afrobeats Electronic Fusion",
+  "seconds": 124,
+  "authorized": true
+ }
+]
